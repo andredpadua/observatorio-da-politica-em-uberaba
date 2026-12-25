@@ -300,5 +300,144 @@
   },
   "previa": "1-dpdw77",
   "fatos": []
+ },
+ {
+  "endereco": "onibus-tem-tregua-no-fim-de-ano",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ônibus têm trégua no fim de ano",
+   "resumo": "O sindicato suspendeu a greve e marcou a retomada para 4/1. Os trabalhadores pedem 12,06% de reajuste; as empresas oferecem 8,32%.",
+   "angulo": "A distância entre os dois lados é de menos de quatro pontos. Sem acordo antes de 4/1, o passageiro volta a esperar mais já na primeira segunda-feira do ano.",
+   "fonte": "JM Online",
+   "url": "https://www.jmonline.com.br/cidade/greve-dos-onibus-em-uberaba-e-suspensa-no-natal-e-sera-retomada-em-janeiro-1.696319",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Retomada prevista da greve dos ônibus.",
+    "url": "https://www.jmonline.com.br/cidade/greve-dos-onibus-em-uberaba-e-suspensa-no-natal-e-sera-retomada-em-janeiro-1.696319"
+   }
+  ],
+  "previa": "1-1ucal9h"
+ },
+ {
+  "endereco": "obra-parada-de-creche-no-copacabana-vai-ser-retomada",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Obra parada de creche no Copacabana vai ser retomada",
+   "resumo": "A licitação para terminar o Cemei Professora Mônica Rodrigues do Nascimento tem teto de R$ 1,1 milhão. As propostas vão até 26 de janeiro.",
+   "angulo": "O valor é o máximo previsto no edital. A disputa ainda precisa ter um vencedor antes de a obra andar.",
+   "fonte": "PNCP",
+   "url": "https://pncp.gov.br/app/editais/18428839000190/2026/237",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-26",
+    "texto": "Fim do prazo das propostas para terminar a creche do Copacabana.",
+    "url": "https://pncp.gov.br/app/editais/18428839000190/2026/237"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "Creche do Copacabana",
+    "url": "https://pncp.gov.br/app/editais/18428839000190/2026/237"
+   }
+  ],
+  "previa": "1-1gq8bgo"
+ },
+ {
+  "endereco": "prefeita-preve-entregar-788-moradias-em-2027",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Prefeita prevê entregar 788 moradias em 2027",
+   "resumo": "São 248 apartamentos no Residencial Líbano e 540 no Alfredo Freire 4, que ficou mais de dez anos parado.",
+   "angulo": "A empresa do Alfredo Freire 4 tem prazo até janeiro de 2028. A promessa de 2027 depende de a obra terminar antes.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/politica/elisa-preve-entrega-de-mais-788-moradias-ao-longo-do-ano-de-2027-1.696598",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-kd2ki8"
+ },
+ {
+  "endereco": "loteamento-com-580-lotes-e-aprovado",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Loteamento com 580 lotes é aprovado",
+   "resumo": "O Residencial Campo Limpo terá 348 lotes para famílias do Minha Casa, Minha Vida com renda de até seis salários mínimos.",
+   "angulo": "Ainda não há venda nem inscrição aberta. Desconfie de quem oferecer vaga.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/politica/prefeitura-aprova-novo-residencial-com-previs-o-de-oferta-de-580-lotes-1.696599",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "Residencial Campo Limpo",
+    "url": "https://jmonline.com.br/politica/prefeitura-aprova-novo-residencial-com-previs-o-de-oferta-de-580-lotes-1.696599"
+   }
+  ],
+  "previa": "1-gdjffp"
+ },
+ {
+  "endereco": "cidade-recebeu-r-22-35-milhoes-em-emendas-estaduais-em-quatro",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Cidade recebeu R$ 22,35 milhões em emendas estaduais em quatro anos",
+   "resumo": "A conta dá R$ 66,16 por morador. Mais da metade foi para a saúde. O Hospital Hélio Angotti recebeu cerca de R$ 4,79 milhões.",
+   "angulo": "Dos R$ 25,8 milhões indicados pelos deputados, cerca de R$ 3,45 milhões ainda não aparecem como pagos.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/politica/sem-deputado-eleito-pela-cidade-uberaba-teve-r-66-por-habitante-de-emendas-da-almg-em-4-anos-1.696646",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-1awk3g"
+ },
+ {
+  "endereco": "divida-da-prefeitura-chega-a-r-846-4-milhoes",
+  "publicada": "2026-12-25",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Dívida da Prefeitura chega a R$ 846,4 milhões",
+   "resumo": "Mais da metade, R$ 455,6 milhões, é o empréstimo do banco andino de fomento para obras como a captação de água no Rio Grande. O levantamento é da Félix Consultoria.",
+   "angulo": "Dívida para obra pode valer a pena. O que importa é quanto da receita vai para as parcelas de cada ano.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/colunas/falandoserio/prefeitura-fecha-o-ano-com-divida-de-r-846-milh-es-1.696624",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-25",
+  "fatos": [],
+  "previa": "1-uaxnva"
+ },
+ {
+  "endereco": "prefeitura-e-codau-publicaram-r-58-milhoes-em-compras",
+  "publicada": "2026-12-25",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura e Codau publicaram R$ 58 milhões em compras",
+   "resumo": "Foram 47 licitações e contratações de 5/11 a 25/12. Limpeza urbana, asfalto e água somam 76% do valor, boa parte pela Codau.",
+   "porque": "A companhia de água também varre a rua e refaz o asfalto. Olhar só a Prefeitura esconde metade do gasto.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18428839000190",
+   "docs": [],
+   "data": "2026-12-25"
+  },
+  "fatos": [],
+  "previa": "1-37gn9s"
  }
 ]
