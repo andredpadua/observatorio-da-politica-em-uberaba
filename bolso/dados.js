@@ -9,7 +9,7 @@ const BOLSO = {
   {"rotulo": "Correção do IPTU", "valor": "pela inflação", "detalhe": "O índice estava em 4,64% em 12 meses no começo de dezembro. O percentual final sai com o fechamento do ano. Quem tem árvore na calçada e adere ao IPTU Verde até 28 de dezembro ganha 5% de desconto; quem já aderiu continua com ele.", "fonte": "JM Online", "url": "https://jmonline.com.br/politica/iptu-tera-correc-o-pela-inflac-o-em-2027-e-mantem-desconto-por-arvores-1.691278", "periodo": "IPTU 2027"},
   {"rotulo": "Desconto no IPTU", "valor": "até 20%", "detalhe": "Foi a regra de 2026: 15% para quem pagou até 9 de abril, à vista ou em até três vezes, e mais 5% para quem tem árvore na calçada e aderiu ao IPTU Verde.", "fonte": "Folha de Uberaba", "url": "https://www.folhauberaba.com.br/prefeitura-de-uberaba-libera-guias-do-iptu-2026-com-desconto-de-ate-20/", "periodo": "IPTU 2026"},
   {"rotulo": "Reajuste da conta de água", "valor": "12%", "detalhe": "Aumento da Codau em todas as faixas de consumo. O esgoto custa 95% do valor da água.", "fonte": "JM Online", "url": "https://jmonline.com.br/colunas/falandoserio/aumento-para-agua-e-esgoto-entra-em-vigor-no-dia-da-mentira-mas-e-verdade-1.606266", "periodo": "Desde 1º/4/2026"},
-  {"rotulo": "Gasolina comum, o litro", "valor": "R$ 6,22", "detalhe": "Preço médio em 7 postos, de R$ 5,89 a R$ 6,59. O etanol sai em média por R$ 4,30.", "fonte": "ANP, via Atlas Público", "url": "https://atlaspublico.com.br/infograficos/precos-do-combustivel/mg/uberaba", "periodo": "7 a 11/12/2026"}
+  {"rotulo": "Gasolina comum, o litro", "valor": "R$ 6,05", "detalhe": "Preço médio em 13 postos, de R$ 5,67 a R$ 6,59. O etanol sai em média por R$ 4,22.", "fonte": "ANP, via Atlas Público", "url": "https://atlaspublico.com.br/infograficos/precos-do-combustivel/mg/uberaba", "periodo": "14 a 18/12/2026"}
  ],
  "agenda": [
   {"data": "2026-12-28", "rotulo": "28 dez 2026", "evento": "Último dia para aderir ao IPTU Verde, que dá 5% de desconto a quem tem árvore na calçada.", "fonte": "JM Online", "url": "https://jmonline.com.br/politica/iptu-tera-correc-o-pela-inflac-o-em-2027-e-mantem-desconto-por-arvores-1.691278"},
@@ -19,5 +19,7 @@ const BOLSO = {
   {"data": "2027-01-07", "rotulo": "7 jan 2027", "evento": "Audiência de conciliação da greve dos ônibus na Justiça do Trabalho, às 14h.", "fonte": "JM Online", "url": "https://jmonline.com.br/cidade/greve-dos-onibus-continua-sem-previs-o-de-fim-e-mantem-frota-reduzida-em-uberaba-1.695928"},
   {"data": "2027-02-15", "rotulo": "15 fev 2027", "evento": "Começam os vencimentos do IPVA 2027, pelo final da placa, em cota única ou três parcelas.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"}
  ],
- "noticias": []
+ "noticias": [
+  {"tag": "Combustível", "titulo": "Etanol sobe e diesel cai na semana do Natal", "resumo": "Na pesquisa do Procon, o etanol foi de R$ 4,24 para R$ 4,28 e a gasolina comum, de R$ 6,13 para R$ 6,14. O diesel comum caiu para R$ 6,68.", "angulo": "A gasolina comum vai de R$ 5,67 a R$ 7,19, conforme o posto. Num tanque de 50 litros, a diferença chega a R$ 76, em cálculo do observatório.", "fonte": "JM Online", "url": "https://jmonline.com.br/cidade/etanol-e-gasolina-comum-registram-alta-e-diesel-fica-mais-barato-em-uberaba-1.696618", "data": "2026-12-23"}
+ ]
 };
