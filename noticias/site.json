@@ -1,0 +1,15 @@
+{
+ "nome": "Observatório da Política em Uberaba",
+ "url": "https://andredpadua.github.io/observatorio-da-politica-em-uberaba/",
+ "de": "de Uberaba",
+ "dados": "CIDADE",
+ "materia": "https://sapl.uberaba.mg.leg.br/materia/",
+ "veto": "da prefeita",
+ "retirar": true,
+ "ilustracao": "Ilustração de Uberaba",
+ "escuro": [
+  696,
+  912
+ ],
+ "largura": 1200
+}
