@@ -439,5 +439,195 @@
   },
   "fatos": [],
   "previa": "1-37gn9s"
+ },
+ {
+  "endereco": "nova-empresa-assume-os-11-ecopontos-em-janeiro",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Nova empresa assume os 11 ecopontos em janeiro",
+   "resumo": "A Seleta começa entre 10 e 15 de janeiro, com parte das equipes. Vai cuidar das caçambas e dos trabalhadores, cerca de 25, que hoje ficam em contratos separados. A licitação é de R$ 6,8 milhões.",
+   "angulo": "A empresa anterior, a Paulista, atrasou salários e responde a processo na Prefeitura. Falta saber se os funcionários atuais serão contratados.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/nova-empresa-tem-data-para-comecar-a-operar-os-ecopontos-de-uberaba-1.697054",
+   "data": "2026-12-26"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-10",
+    "texto": "Seleta começa a assumir os ecopontos, entre os dias 10 e 15.",
+    "url": "https://jmonline.com.br/cidade/nova-empresa-tem-data-para-comecar-a-operar-os-ecopontos-de-uberaba-1.697054"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-26",
+    "texto": "Nova empresa nos ecopontos",
+    "url": "https://jmonline.com.br/cidade/nova-empresa-tem-data-para-comecar-a-operar-os-ecopontos-de-uberaba-1.697054"
+   }
+  ],
+  "previa": "1-oharz4"
+ },
+ {
+  "endereco": "ministerio-publico-denuncia-vereador-e-mais-sete-pessoas",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Ministério Público denuncia vereador e mais sete pessoas",
+   "resumo": "É a segunda fase da Operação Caça Fantasmas. O vereador Almir Silva (Republicanos), afastado pela Justiça, foi acusado 314 vezes de desvio de dinheiro público, de 2017 a 2026. O prejuízo apontado é de R$ 945,6 mil, ou R$ 1,9 milhão corrigido.",
+   "angulo": "A Justiça ainda vai decidir se aceita a denúncia, e denunciado não é condenado. Neste mês, a defesa disse que só falaria depois de conhecer a decisão que prorrogou o afastamento. O órgão pede a perda do mandato e R$ 1 milhão por dano moral coletivo.",
+   "fonte": "MPMG",
+   "url": "https://www.mpmg.mp.br/portal/menu/comunicacao/noticias/operacao-caca-fantasmas-mpmg-denuncia-oito-pessoas-por-desvio-de-recursos-publicos-na-camara-municipal-de-uberaba.shtml",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-26",
+  "apuracao": {
+   "eixo": "Fiscalização",
+   "titulo": "Entenda o caso Almir Silva",
+   "resumo": "Em 18/12, o Ministério Público fez a segunda denúncia da Operação Caça Fantasmas, contra o vereador afastado e outras sete pessoas, com prejuízo apontado de R$ 945,6 mil entre 2017 e 2026. A Justiça ainda vai analisá-la; a primeira já é processo. Quatro investigados confessaram e fecharam acordos de R$ 64 mil, à espera do juiz. Na Câmara, a comissão vai notificar Almir por edital depois do recesso, e ele terá dez dias para se defender.",
+   "porque": "São dois caminhos: a Justiça julga o crime, e a Câmara decide sobre o mandato. A Câmara não cassa um vereador desde 1999.",
+   "doc": "Denúncia, no site do MPMG",
+   "url": "https://www.mpmg.mp.br/portal/menu/comunicacao/noticias/operacao-caca-fantasmas-mpmg-denuncia-oito-pessoas-por-desvio-de-recursos-publicos-na-camara-municipal-de-uberaba.shtml",
+   "docs": [
+    {
+     "doc": "Notificação por edital, no JM Online",
+     "url": "https://jmonline.com.br/politica/comiss-o-processante-devera-notificar-almir-silva-por-edital-apos-o-recesso-1.696239"
+    },
+    {
+     "doc": "Criação da comissão, na Folha de Uberaba",
+     "url": "https://www.folhauberaba.com.br/caso-almir-silva-camara-de-uberaba-cria-comissao-processante-apos-investigacao-sobre-suposto-esquema-de-funcionarios-fantasmas/"
+    }
+   ],
+   "data": "2026-12-21"
+  },
+  "fatos": [],
+  "previa": "1-10kza2m"
+ },
+ {
+  "endereco": "veterinario-gratuito-tem-centenas-de-pedidos-na-fila",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Veterinário gratuito tem centenas de pedidos na fila",
+   "resumo": "A Prefeitura paga R$ 1,65 milhão por ano ao Hospital Veterinário da Uniube para atender animais de famílias do CadÚnico, protetores e ONGs. Em 2025, foram 1.600 animais.",
+   "angulo": "Quem escolhe os casos é a Superintendência de Bem-Estar Animal. Publicar a posição na fila ajudaria quem espera.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/atendimento-gratuito-para-c-es-e-gatos-tem-procura-maior-que-verba-disponivel-em-uberaba-1.697050",
+   "data": "2026-12-26"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-ohxi3b"
+ },
+ {
+  "endereco": "botao-do-panico-passa-a-ser-entregue-em-mais-lugares",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Botão do pânico passa a ser entregue em mais lugares",
+   "resumo": "Mulheres vítimas de violência podem retirar o aparelho no Fórum Melo Viana e na Penitenciária. O Centro Integrado da Mulher registrou 1.162 atendimentos em 2026.",
+   "angulo": "Mais pontos de entrega encurtam o caminho de quem está em risco. Em emergência, ligue 190.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/bot-o-do-panico-agora-pode-ser-retirado-no-forum-e-na-penitenciaria-em-uberaba-1.697048",
+   "data": "2026-12-26"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-1rgslnt"
+ },
+ {
+  "endereco": "iss-e-itbi-rendem-mais-que-o-previsto-e-o-iptu-fica-abaixo",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "ISS e ITBI rendem mais que o previsto, e o IPTU fica abaixo",
+   "resumo": "Até novembro, o ISS somou R$ 203,3 milhões, para uma previsão de R$ 201,8 milhões. O ITBI, cobrado na venda de imóveis, chegou a R$ 40,2 milhões, contra R$ 35,5 milhões. O IPTU ficou R$ 5 milhões abaixo.",
+   "angulo": "O ITBI passou 13% da previsão, em cálculo do observatório. Pode ser sinal de mercado imobiliário aquecido.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/colunas/falandoserio/arrecadac-o-de-iss-e-itbi-supera-previs-o-em-2026-1.696966",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-16vafqx"
+ },
+ {
+  "endereco": "tapa-buraco-usou-6-630-toneladas-de-asfalto-em-2026",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Tapa-buraco usou 6.630 toneladas de asfalto em 2026",
+   "resumo": "Foi uma vez e meia a mais que em 2025, quando foram 2.626 toneladas. O serviço custou cerca de R$ 5,3 milhões e passou por 2.100 ruas e avenidas.",
+   "angulo": "Mais remendo pode ser serviço em dia ou asfalto no fim da vida. Vale cobrar quantos buracos voltaram a abrir.",
+   "fonte": "Folha de Uberaba",
+   "url": "https://www.folhauberaba.com.br/uberaba-utiliza-66-mil-toneladas-de-asfalto-em-operacoes-de-tapa-buraco-em-2026/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "Tapa-buraco em 2.100 ruas",
+    "url": "https://www.folhauberaba.com.br/uberaba-utiliza-66-mil-toneladas-de-asfalto-em-operacoes-de-tapa-buraco-em-2026/"
+   }
+  ],
+  "previa": "1-oyu13j"
+ },
+ {
+  "endereco": "uberabao-pode-ser-entregue-a-iniciativa-privada",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Uberabão pode ser entregue à iniciativa privada",
+   "resumo": "A Prefeitura chamou interessados em estudar a concessão ou parceria do estádio, que pode virar arena multiuso. Eles têm 45 dias para pedir autorização e mais 120 para entregar os estudos.",
+   "angulo": "É só a fase de estudos, sem custo para a Prefeitura. Concessão de verdade ainda dependeria de licitação.",
+   "fonte": "Folha de Uberaba",
+   "url": "https://www.folhauberaba.com.br/prefeitura-abre-estudos-para-possivel-concessao-do-uberabao-e-transformacao-em-arena-multiuso/",
+   "data": "2026-12-17"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-17",
+    "texto": "Estudos para o Uberabão",
+    "url": "https://www.folhauberaba.com.br/prefeitura-abre-estudos-para-possivel-concessao-do-uberabao-e-transformacao-em-arena-multiuso/"
+   }
+  ],
+  "previa": "1-21wmvl"
+ },
+ {
+  "endereco": "ginasio-da-feti-tera-reforma-ate-junho",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ginásio da Feti terá reforma até junho",
+   "resumo": "O projeto prevê plataforma para cadeirantes e conserto do piso de madeira. O prédio é do antigo Clube Sírio-Libanês, fundado em 1925.",
+   "angulo": "O custo total e a origem do dinheiro não foram informados. Um bazar solidário arrecadou R$ 34,4 mil em março.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/ginasio-historico-da-feti-tera-reforma-com-acessibilidade-ate-junho-de-2027-1.697046",
+   "data": "2026-12-26"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-187aw9e"
+ },
+ {
+  "endereco": "prefeitura-e-codau-publicaram-r-57-5-milhoes-em-compras",
+  "publicada": "2026-12-26",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura e Codau publicaram R$ 57,5 milhões em compras",
+   "resumo": "Foram 43 licitações e contratações de 6/11 a 26/12. Limpeza urbana, asfalto e água somam 77% do valor, boa parte pela Codau.",
+   "porque": "A companhia de água também varre a rua e refaz o asfalto. Olhar só a Prefeitura esconde metade do gasto.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18428839000190",
+   "docs": [],
+   "data": "2026-12-26"
+  },
+  "fatos": [],
+  "previa": "1-13ieh2e"
  }
 ]
