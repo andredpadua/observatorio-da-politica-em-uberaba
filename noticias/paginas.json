@@ -661,5 +661,128 @@
   "edicao_de": "2026-12-26",
   "fatos": [],
   "previa": "1-1pm4mml"
+ },
+ {
+  "endereco": "prova-de-vida-dos-aposentados-termina-no-dia-31",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Prova de vida dos aposentados termina no dia 31",
+   "resumo": "Cerca de 900 aposentados e pensionistas da Prefeitura ainda não fizeram a comprovação. Ela é só pelo aplicativo Meu RPPS. Quem perder o prazo pode ficar sem o pagamento até regularizar.",
+   "angulo": "O Ipserv não abre em 31/12. Quem precisa de ajuda presencial tem de segunda a quarta, das 8h às 14h, na Rua Major Eustáquio, 542. O telefone é (34) 3318-6900.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/cerca-de-900-aposentados-e-pensionistas-de-uberaba-ainda-n-o-se-regularizaram-1.697124",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Fim do prazo da prova de vida dos aposentados e pensionistas da Prefeitura.",
+    "url": "https://jmonline.com.br/cidade/cerca-de-900-aposentados-e-pensionistas-de-uberaba-ainda-n-o-se-regularizaram-1.697124"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-27",
+    "texto": "Prova de vida até 31/12",
+    "url": "https://jmonline.com.br/cidade/cerca-de-900-aposentados-e-pensionistas-de-uberaba-ainda-n-o-se-regularizaram-1.697124"
+   }
+  ],
+  "previa": "1-9b3arg"
+ },
+ {
+  "endereco": "contratos-com-escritorios-de-advocacia-estao-no-tribunal",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Contratos com escritórios de advocacia estão no Tribunal de Contas",
+   "resumo": "A OAB de Uberaba e procuradores concursados questionam duas contratações: uma para cobrar mais de R$ 200 milhões do SUS e outra para recuperar imposto de renda. Nesta, o Ministério Público recomendou a suspensão, porque os honorários podem chegar a R$ 6,7 milhões. O consórcio que credenciou o escritório disse que vai acatar.",
+   "angulo": "A Prefeitura justificou a escolha pela tecnologia do escritório, que analisa notas fiscais em massa, e disse que rescinde se houver necessidade jurídica. A dúvida é se os procuradores da casa poderiam fazer o serviço.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/colunas/falandoserio/falta-do-cinto-mais-de-800-motoristas-multados-no-transito-em-apenas-um-mes-1.697088",
+   "data": "2026-12-26"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-26",
+    "texto": "Contratos de advocacia em análise",
+    "url": "https://jmonline.com.br/colunas/falandoserio/falta-do-cinto-mais-de-800-motoristas-multados-no-transito-em-apenas-um-mes-1.697088"
+   }
+  ],
+  "previa": "1-1b1w3j8"
+ },
+ {
+  "endereco": "podas-de-arvores-sobem-de-4-500-para-15-660-em-um-ano",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Podas de árvores sobem de 4.500 para 15.660 em um ano",
+   "resumo": "A Prefeitura também retirou mais de 300 árvores com risco de queda e pintou quase 140 km de meio-fio. Os números são do balanço da Secretaria de Serviços Urbanos.",
+   "angulo": "Poda feita antes da chuva evita queda de galho sobre fio, carro e casa.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/com-r-5-3-milh-es-uberaba-amplia-tapa-buraco-e-alcanca-2-100-ruas-em-2026-1.697123",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-xbqlg9"
+ },
+ {
+  "endereco": "falta-de-cinto-rende-807-multas-em-um-mes",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Falta de cinto rende 807 multas em um mês",
+   "resumo": "Outras 359 foram por uso do celular ao volante, em novembro. O total de multas do mês soma R$ 962,2 mil. Houve ainda 111 motoristas sem habilitação e 33 sob efeito de álcool.",
+   "angulo": "Pela lei, o dinheiro das multas tem de voltar para o trânsito, em sinalização, obras, fiscalização e educação.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/colunas/falandoserio/falta-do-cinto-mais-de-800-motoristas-multados-no-transito-em-apenas-um-mes-1.697088",
+   "data": "2026-12-26"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-26",
+    "texto": "Contratos de advocacia em análise",
+    "url": "https://jmonline.com.br/colunas/falandoserio/falta-do-cinto-mais-de-800-motoristas-multados-no-transito-em-apenas-um-mes-1.697088"
+   }
+  ],
+  "previa": "1-1mnjbz8"
+ },
+ {
+  "endereco": "cidade-teve-quase-29-mil-raios-em-2026",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Cidade teve quase 29 mil raios em 2026",
+   "resumo": "A Cemig contou 28.849 descargas entre janeiro e 21 de dezembro. Na área atendida por ela, os raios de setembro a novembro cresceram 143% sobre 2025.",
+   "angulo": "Durante a tempestade, evite chuveiro elétrico, árvore isolada e piscina. Fio caído: fique longe e avise a Cemig.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/uberaba-registra-quase-29-mil-raios-em-2026-cemig-alerta-para-cuidados-durante-tempestades-1.697094",
+   "data": "2026-12-26"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1sinkcp"
+ },
+ {
+  "endereco": "prefeitura-e-codau-publicaram-r-54-7-milhoes-em-compras",
+  "publicada": "2026-12-27",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura e Codau publicaram R$ 54,7 milhões em compras",
+   "resumo": "Foram 41 licitações e contratações de 7/11 a 27/12. Limpeza urbana, asfalto e água somam 81% do valor, boa parte pela Codau.",
+   "porque": "A companhia de água também varre a rua e refaz o asfalto. Olhar só a Prefeitura esconde metade do gasto.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18428839000190",
+   "docs": [],
+   "data": "2026-12-27"
+  },
+  "fatos": [],
+  "previa": "1-ecwytn"
  }
 ]
