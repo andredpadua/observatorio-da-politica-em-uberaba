@@ -784,5 +784,99 @@
   },
   "fatos": [],
   "previa": "1-ecwytn"
+ },
+ {
+  "endereco": "hemocentro-pede-sangue-todos-os-tipos-estao-em-nivel-critico",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Hemocentro pede sangue: todos os tipos estão em nível crítico",
+   "resumo": "A doação funciona das 7h às 12h, de segunda (28) a quinta (31). Não abre em 1º e 2 de janeiro.",
+   "angulo": "O endereço é Avenida Getúlio Guaritá, 250, no Abadia. O telefone é (34) 3074-3200. Doar antes da virada ajuda a cobrir os dois dias fechados.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/hemocentro-de-uberaba-pede-doac-es-para-o-ano-novo-e-tera-horario-especial-de-atendimento-1.697146",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Último dia para doar sangue antes da virada, das 7h às 12h, no Hemocentro.",
+    "url": "https://jmonline.com.br/cidade/hemocentro-de-uberaba-pede-doac-es-para-o-ano-novo-e-tera-horario-especial-de-atendimento-1.697146"
+   }
+  ],
+  "previa": "1-19954yj"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-e-prorrogado-ate-terca",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor é prorrogado até terça",
+   "resumo": "O aviso de grande perigo do Inmet para Uberaba e Uberlândia vale agora até as 23h59 de 29/12. A temperatura fica 5 °C acima da média.",
+   "angulo": "Beba água ao longo do dia e evite o sol das 10h às 16h. Idosos, crianças e quem trabalha na rua correm mais risco. Emergência médica: 192 (SAMU).",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/tempo/2026/12/27/uberlandia-e-mais-1-cidade-de-mg-em-alerta-vermelho-5c-acima-da-media-ameaca-a-saude-diz-inmet",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-29",
+    "texto": "Fim previsto do alerta de onda de calor, às 23h59.",
+    "url": "https://www.otempo.com.br/tempo/2026/12/27/uberlandia-e-mais-1-cidade-de-mg-em-alerta-vermelho-5c-acima-da-media-ameaca-a-saude-diz-inmet"
+   }
+  ],
+  "previa": "1-rwey3x"
+ },
+ {
+  "endereco": "escolas-municipais-tem-novos-diretores-ate-2030",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Escolas municipais têm novos diretores até 2030",
+   "resumo": "A Prefeitura diplomou 159 gestores, 79 deles diretores, para 39 escolas e 40 centros de educação infantil. Eles passaram por prova e por votação eletrônica.",
+   "angulo": "A equipe vai cuidar de cerca de 30 mil alunos em 2027. É a quem a família recorre quando falta professor, vaga ou manutenção.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/uberaba-tem-159-novos-gestores-escolares-para-o-periodo-2027-2030-1.697148",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-r9435h"
+ },
+ {
+  "endereco": "br-262-espera-30-mais-carros-nas-festas",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "BR-262 espera 30% mais carros nas festas",
+   "resumo": "Entre Uberaba e Betim, os horários mais cheios são 30/12, das 9h às 18h; 31/12, das 6h às 13h; 2/1, das 9h às 17h; e 3/1, das 9h às 18h.",
+   "angulo": "Na BR-050, a alta prevista é de 4,8% sobre 2025. A ajuda na BR-050 é pelo 0800 940 0700.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/rodovias-da-regi-o-esperam-aumento-de-ate-30-no-fluxo-durante-as-festas-de-fim-de-ano-1.695920",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1bzr2vu"
+ },
+ {
+  "endereco": "marcacao-de-consultas-do-sus-atende-na-semana-do-ano-novo",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Marcação de consultas do SUS atende na semana do Ano-Novo",
+   "resumo": "A equipe da Fila Eletrônica trabalha das 7h às 21h de 28 a 30/12 e das 7h às 17h em 2/1.",
+   "angulo": "Atenda a ligação: quem confirma e falta precisa voltar ao posto e entrar de novo na fila. Para desistir, avise dois dias antes, no 0800 942 3160.",
+   "fonte": "Prefeitura de Uberaba",
+   "url": "https://portal.uberaba.mg.gov.br/secretaria_noticias/fila-eletronica-mantem-equipes-em-atividade-durante-o-periodo-de-festas-de-final-de-ano",
+   "data": "2026-12-21"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-hsri8s"
  }
 ]
