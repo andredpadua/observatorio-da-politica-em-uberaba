@@ -981,5 +981,76 @@
   "edicao_de": "2026-12-28",
   "fatos": [],
   "previa": "1-fvcxiz"
+ },
+ {
+  "endereco": "cidade-tem-226-casos-de-dengue-e-foco-do-mosquito-em-alta",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Cidade tem 226 casos de dengue e foco do mosquito em alta",
+   "resumo": "São 9.235 notificações em 2026, sem mortes. Em novembro, 6,9% dos imóveis vistoriados tinham foco do mosquito, contra 3,5% um ano antes. Das 18 regiões, 16 passaram de 5%.",
+   "angulo": "Metade dos focos estava em recipientes móveis, como vasos de planta. Com chuva e calor juntos, esvaziar esses objetos toda semana é o que mais depende do morador.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/uberaba-ultrapassa-9-2-mil-notificac-es-de-dengue-e-confirma-226-casos-em-2026-1.697206",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-1d1we3r"
+ },
+ {
+  "endereco": "procon-atende-na-praca-rui-barbosa-nesta-terca-29",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Procon atende na Praça Rui Barbosa nesta terça (29)",
+   "resumo": "O atendimento vai das 8h30 às 13h, na Feira da Agricultura Familiar. É preciso levar documento com foto e, para reclamar, nota fiscal, contrato ou comprovante de pagamento.",
+   "angulo": "É a última ação de rua do ano. Depois, o Procon atende pelo 151 e na Avenida Leopoldino de Oliveira, 2.976.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/procon-movel-encerra-atendimentos-de-2026-nesta-terca-feira-na-praca-rui-barbosa-1.697205",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-29",
+    "texto": "Procon Móvel na Praça Rui Barbosa, das 8h30 às 13h.",
+    "url": "https://jmonline.com.br/cidade/procon-movel-encerra-atendimentos-de-2026-nesta-terca-feira-na-praca-rui-barbosa-1.697205"
+   }
+  ],
+  "previa": "1-1hniud9"
+ },
+ {
+  "endereco": "sus-orienta-sobre-diu-implante-laqueadura-e-vasectomia",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "SUS orienta sobre DIU, implante, laqueadura e vasectomia",
+   "resumo": "Os encontros são toda terça, às 8h, no Caism, na Avenida Leopoldino de Oliveira, 1.160. Não é preciso agendar. De janeiro a setembro, a cidade fez 343 laqueaduras e 79 vasectomias.",
+   "angulo": "Laqueadura e vasectomia são permitidas a quem tem mais de 21 anos ou dois filhos vivos, sem autorização do cônjuge.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/uberaba-amplia-acesso-a-metodos-contraceptivos-com-encontros-gratuitos-no-caism-1.697208",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-19kqitz"
+ },
+ {
+  "endereco": "voos-oferecem-1-9-mil-assentos-ate-3-de-janeiro",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Voos oferecem 1,9 mil assentos até 3 de janeiro",
+   "resumo": "De 23/12 a 3/1, são mais de 3 mil lugares, 96,9% acima da temporada anterior. As ligações são com Guarulhos e Belo Horizonte.",
+   "angulo": "O número conta lugares à venda, não passageiros. O voo da Latam para Guarulhos, que começou em janeiro, saiu quatro vezes por semana em dezembro.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/aeroporto-de-uberaba-tera-1-9-mil-assentos-em-voos-na-ultima-semana-do-ano-1.697211",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-21zv5y"
  }
 ]
