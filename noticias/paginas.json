@@ -1641,5 +1641,44 @@
   "edicao_de": "2026-12-31",
   "fatos": [],
   "previa": "1-1cn4y5n"
+ },
+ {
+  "endereco": "falta-formula-para-quem-se-alimenta-por-sonda",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Falta fórmula para quem se alimenta por sonda",
+   "resumo": "O filho de uma paciente diz que a Farmácia Municipal está sem o produto há cerca de 30 dias. A Prefeitura costuma fornecer 70% da quantidade receitada, e a família compra o resto. A Secretaria de Saúde diz que a reposição está em andamento com os fornecedores.",
+   "angulo": "A secretaria não deu data para a entrega. Pela conta da família, são 50 litros por mês, a mais de R$ 30 cada: sem a parte da rede pública, o gasto passa de R$ 1.500, em cálculo do observatório.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/pacientes-que-se-alimentam-por-sonda-ficam-sem-formula-na-rede-publica-de-uberaba-1.698176",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-8rbygy"
+ },
+ {
+  "endereco": "cidade-tera-feriado-de-chico-xavier-em-2-de-abril",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Cidade terá feriado de Chico Xavier em 2 de abril",
+   "resumo": "A data entra no calendário pela primeira vez em 2027 e cai numa sexta-feira. Foi criada pela Lei 14.565, de abril de 2026. A Sexta-feira da Paixão será uma semana antes, em 26 de março.",
+   "angulo": "São duas sextas seguidas de feriado, o que pesa na agenda do comércio, das escolas e das consultas. O aniversário da cidade, 2 de março, será numa terça.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/uberaba-ganha-novo-feriado-em-2027-em-homenagem-a-chico-xavier-confira-o-calendario-1.698156",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-04-02",
+    "texto": "Primeiro feriado municipal em homenagem a Chico Xavier.",
+    "url": "https://jmonline.com.br/cidade/uberaba-ganha-novo-feriado-em-2027-em-homenagem-a-chico-xavier-confira-o-calendario-1.698156"
+   }
+  ],
+  "previa": "1-1dd91s2"
  }
 ]
