@@ -1416,12 +1416,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura e Codau publicaram R$ 56,7 milhões em compras",
-   "resumo": "Foram 47 licitações e contratações de 10/11 a 30/12. Limpeza urbana, obras e água somam 80% do valor, boa parte pela Codau. Total e percentual são cálculo do observatório.",
+   "resumo": "Foram 47 licitações e contratações de 11/11 a 31/12. Limpeza urbana, obras e água somam 80% do valor, boa parte pela Codau. Total e percentual são cálculo do observatório.",
    "porque": "A companhia de água também varre a rua e refaz o asfalto. Olhar só a Prefeitura esconde metade do gasto.",
    "doc": "Compras da Prefeitura no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=18428839000190",
    "docs": [],
-   "data": "2026-12-30"
+   "data": "2026-12-31"
   },
   "fatos": [],
   "previa": "1-uo1qkx"
@@ -1473,5 +1473,173 @@
   "edicao_de": "2026-12-30",
   "fatos": [],
   "previa": "1-1iui359"
+ },
+ {
+  "endereco": "iptu-2027-15-de-desconto-a-vista-ate-9-de-abril",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "IPTU 2027: 15% de desconto à vista até 9 de abril",
+   "resumo": "O mesmo desconto vale para quem dividir em três vezes, com vencimentos em 5/2, 9/3 e 9/4. Sem desconto, são até nove parcelas, de abril a dezembro. As guias saem em 25 de janeiro.",
+   "angulo": "O desconto só vale para imóvel sem dívida. Quem tem IPTU atrasado precisa regularizar antes. As regras estão no Decreto 3.066.",
+   "fonte": "Folha Uberaba",
+   "url": "https://www.folhauberaba.com.br/iptu-2027-tera-desconto-de-ate-20-para-pagamento-a-vista-em-uberaba/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-25",
+    "texto": "Guias do IPTU 2027 ficam disponíveis.",
+    "url": "https://www.folhauberaba.com.br/iptu-2027-tera-desconto-de-ate-20-para-pagamento-a-vista-em-uberaba/"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-02-05",
+    "texto": "Vence a primeira das três parcelas do IPTU com desconto.",
+    "url": "https://www.folhauberaba.com.br/iptu-2027-tera-desconto-de-ate-20-para-pagamento-a-vista-em-uberaba/"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Regras do IPTU 2027",
+    "url": "https://www.folhauberaba.com.br/iptu-2027-tera-desconto-de-ate-20-para-pagamento-a-vista-em-uberaba/"
+   }
+  ],
+  "previa": "1-nfpmo2"
+ },
+ {
+  "endereco": "camara-devolve-r-1-5-milhao-e-indica-r-1-milhao-para-os-onibus",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Câmara devolve R$ 1,5 milhão e indica R$ 1 milhão para os ônibus",
+   "resumo": "O dinheiro vem do rendimento de aplicações. Há ainda R$ 140 mil para a Polícia Civil, R$ 120 mil para comerciantes da Rua Artur Machado e verba para praça, quadra, cultura e a piscina do Cemea Boa Vista.",
+   "angulo": "A Câmara só sugere: quem decide o destino é a Prefeitura. A greve dos ônibus pode voltar na segunda-feira (4).",
+   "fonte": "Câmara de Uberaba",
+   "url": "https://portal.camarauberaba.mg.gov.br/noticias/camara-devolve-r15-milhao-a-prefeitura-e-prioriza-investimentos-no-transporte-publico/",
+   "data": "2026-12-30",
+   "img": "https://portal.camarauberaba.mg.gov.br/wp-content/uploads/2026/12/55700465342_8238b2f2b0_c.jpg",
+   "credito": "Câmara de Uberaba"
+  },
+  "edicao_de": "2026-12-31",
+  "situacao": {
+   "projeto": "Reforço no subsídio dos ônibus (PL 680/2026)",
+   "texto": "A votação ficou para 2027. Em 30/12, a Câmara indicou R$ 1 milhão devolvido à Prefeitura para o subsídio",
+   "data": "2026-12-30"
+  },
+  "fatos": [],
+  "previa": "1-v23qmj"
+ },
+ {
+  "endereco": "viagens-da-prefeita-custaram-r-255-mil-de-2021-a-2026",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Viagens da prefeita custaram R$ 255 mil de 2021 a 2026",
+   "resumo": "O valor soma diárias, passagens aéreas e hospedagem. Foi informado pela Secretaria de Comunicação ao deputado Tony Carlos, com base em levantamento da Controladoria-Geral.",
+   "angulo": "O levantamento não detalha destinos nem objetivos. É essa parte que permite saber o que cada viagem trouxe para a cidade.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/colunas/falandoserio/secom-revela-os-valores-das-viagens-de-elisa-ao-longo-dos-seus-mandatos-1.697931",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-98u398"
+ },
+ {
+  "endereco": "cidade-perde-110-empregos-em-novembro-o-segundo-mes-no-vermelho",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Cidade perde 110 empregos em novembro, o segundo mês no vermelho",
+   "resumo": "A construção fechou 165 vagas e o campo, 141. O comércio abriu 184. De janeiro a novembro, o saldo ainda é positivo, com 1.334 vagas.",
+   "angulo": "O comércio contrata para o Natal, e parte dessas vagas é temporária. Janeiro mostrará quantas ficaram.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/politica/uberaba-fecha-110-vagas-de-emprego-em-novembro-e-tem-2-mes-seguido-de-perdas-1.697933",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-1rcnp5u"
+ },
+ {
+  "endereco": "iluminacao-de-pracas-e-ruas-custou-r-18-4-milhoes-em-2026",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Iluminação de praças e ruas custou R$ 18,4 milhões em 2026",
+   "resumo": "Foram 90 obras e 2.371 pontos de luz até 22/12. As praças ficaram com R$ 13,7 milhões. Outras 11 obras estão em andamento, entre elas a da Rua Artur Machado.",
+   "angulo": "A conta dá cerca de R$ 7,8 mil por ponto, em cálculo do observatório.",
+   "fonte": "Folha Uberaba",
+   "url": "https://www.folhauberaba.com.br/uberaba-conclui-90-obras-de-iluminacao-publica-com-investimento-de-r-184-milhoes/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Iluminação pública",
+    "url": "https://www.folhauberaba.com.br/uberaba-conclui-90-obras-de-iluminacao-publica-com-investimento-de-r-184-milhoes/"
+   }
+  ],
+  "previa": "1-1vhfyo5"
+ },
+ {
+  "endereco": "fila-eletronica-do-sus-atende-neste-sabado-2",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Fila Eletrônica do SUS atende neste sábado (2)",
+   "resumo": "A marcação de consultas e exames funciona das 7h às 17h, pelo (34) 3331-2700.",
+   "angulo": "Quem confirma e falta volta ao clínico do posto. Para cancelar, avise dois dias antes pelo 0800 942 3160.",
+   "fonte": "Folha Uberaba",
+   "url": "https://www.folhauberaba.com.br/fila-eletronica-tera-atendimento-neste-sabado-para-agendamento-de-consultas-e-exames-em-uberaba/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-02",
+    "texto": "Fila Eletrônica do SUS atende das 7h às 17h, pelo (34) 3331-2700.",
+    "url": "https://www.folhauberaba.com.br/fila-eletronica-tera-atendimento-neste-sabado-para-agendamento-de-consultas-e-exames-em-uberaba/"
+   }
+  ],
+  "previa": "1-10cg8zr"
+ },
+ {
+  "endereco": "atlas-mantem-plano-de-fabrica-de-fertilizante-de-r-6-bilhoes",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Atlas mantém plano de fábrica de fertilizante de R$ 6 bilhões",
+   "resumo": "A empresa respondeu a alertas de especialistas sobre a desaceleração do hidrogênio verde. O projeto está na engenharia básica, antes da obra, e prevê operar no primeiro semestre de 2031.",
+   "angulo": "A promessa é de 540 empregos fixos. Até a decisão de construir, é plano, não obra.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/politica/atlas-mantem-projeto-em-meio-a-alertas-sobre-hidrogenio-verde-1.697938",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-jmarzo"
+ },
+ {
+  "endereco": "ultimo-repasse-federal-do-ano-traz-r-4-13-milhoes",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Último repasse federal do ano traz R$ 4,13 milhões",
+   "resumo": "É a terceira parcela de dezembro do Fundo de Participação dos Municípios. No país, ela veio 6,72% menor que a do mesmo período de 2025.",
+   "angulo": "O fundo é formado por impostos federais. Quando a arrecadação cai em Brasília, a Prefeitura recebe menos.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/politica/uberaba-recebe-mais-r-4-13-milh-es-no-ultimo-repasse-do-fpm-deste-ano-1.697939",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-1cn4y5n"
  }
 ]
