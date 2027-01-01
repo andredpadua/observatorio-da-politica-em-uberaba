@@ -1680,5 +1680,140 @@
    }
   ],
   "previa": "1-1dd91s2"
+ },
+ {
+  "endereco": "iptu-sobe-4-81-em-2027",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "IPTU sobe 4,81% em 2027",
+   "resumo": "É a inflação medida pelo IPCA de dezembro de 2025 a novembro de 2026. O reajuste foi de 4,17% em 2026 e de 4,24% em 2025. O desconto é de 15% à vista ou em três vezes, e de 20% para quem declarou calçada arborizada até 28/12.",
+   "angulo": "O reajuste vale sobre o imposto cheio, antes do desconto. O índice das taxas e multas subiu bem mais: 14,13%.",
+   "fonte": "Antena 10 FM, com g1",
+   "url": "https://www.antena10fm.com.br/noticiaatual/geral_iptu-2027-tem-reajuste-de-48-em-uberaba-veja-como-ter-desconto",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2027-01-01",
+    "texto": "IPTU 2027 sobe 4,81%",
+    "url": "https://www.antena10fm.com.br/noticiaatual/geral_iptu-2027-tem-reajuste-de-48-em-uberaba-veja-como-ter-desconto"
+   }
+  ],
+  "previa": "1-70jpuj"
+ },
+ {
+  "endereco": "fernando-mendes-comeca-o-mandato-de-presidente-da-camara",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Fernando Mendes começa o mandato de presidente da Câmara",
+   "resumo": "Luciene Fachinelli e Cabo Diego Fabiano são os vices. Samuel Pereira e Varciel Borges ficam com as secretarias. O mandato vai até o fim de 2028.",
+   "angulo": "A nova Mesa decide quando vai a voto o reforço do subsídio dos ônibus, com a greve marcada para voltar na segunda (4).",
+   "fonte": "Folha Uberaba",
+   "url": "https://www.folhauberaba.com.br/fernando-mendes-e-eleito-presidente-da-camara-de-uberaba-para-o-bienio-2027-2028/",
+   "data": "2026-12-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-34j5s"
+ },
+ {
+  "endereco": "domingo-3-tem-alerta-amarelo-de-temporal",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Domingo (3) tem alerta amarelo de temporal",
+   "resumo": "O Inmet prevê até 50 mm de chuva no dia, vento de 40 a 60 km/h e granizo, da meia-noite às 23h59. Hoje a máxima é de 37 °C, com ar seco até as 20h.",
+   "angulo": "Depois de dias de calor forte, a chuva vem com vento. Emergência: 193 (Bombeiros) ou 199 (Defesa Civil).",
+   "fonte": "Inmet",
+   "url": "https://avisos.inmet.gov.br/56954",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-112t8x3"
+ },
+ {
+  "endereco": "cohagra-cria-programa-para-ouvir-os-bairros",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Cohagra cria programa para ouvir os bairros",
+   "resumo": "O Cohagra Mais Perto vai levantar pedidos de moradores sobre moradia e infraestrutura e repassar aos órgãos responsáveis.",
+   "angulo": "A própria resolução avisa que o programa não garante atender a tudo. Vale cobrar a lista dos pedidos e a resposta de cada um.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/politica/cohagra-cria-programa-para-identificar-demandas-e-necessidades-dos-bairros-1.697941",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1o48pqz"
+ },
+ {
+  "endereco": "multa-por-fogos-com-barulho-sobe-para-ate-r-5-447-40",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Multa por fogos com barulho sobe para até R$ 5.447,40",
+   "resumo": "O teto era de R$ 4.772,80 em 2026. A alta vem do novo valor da Unidade Fiscal. A lei proíbe vender, guardar e soltar fogos com estampido.",
+   "angulo": "A denúncia é pelo 153, 24 horas, ou pelo WhatsApp (34) 3336-4546, da Guarda Civil.",
+   "fonte": "Folha Uberaba",
+   "url": "https://www.folhauberaba.com.br/multa-por-fogos-de-artificio-com-barulho-pode-chegar-a-r-54-mil-em-uberaba-em-2027/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-cx42fo"
+ },
+ {
+  "endereco": "uftm-escolhe-novo-reitor-no-primeiro-semestre",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "UFTM escolhe novo reitor no primeiro semestre",
+   "resumo": "O voto dos professores terá peso maior que o de técnicos e alunos. Vence a chapa com mais da metade dos votos ponderados, mesmo se for a única.",
+   "angulo": "Não haverá debate com os três segmentos no primeiro turno. O nome precisa estar definido até 16 de abril.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/colunas/falandoserio/eleic-o-na-uftm-tem-previs-o-de-dois-turnos-ate-com-chapa-unica-1.698187",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-c9w64j"
+ },
+ {
+  "endereco": "marinha-fez-967-inspecoes-em-barcos-da-regiao-em-2026",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Marinha fez 967 inspeções em barcos da região em 2026",
+   "resumo": "Foram 96 autos de infração e 17 apreensões no Triângulo e no Alto Paranaíba. Faltar habilitação, coletes ou documentos está entre os problemas mais comuns.",
+   "angulo": "Nas férias, confira o colete de cada passageiro e a habilitação de quem conduz antes de sair.",
+   "fonte": "JM Online",
+   "url": "https://jmonline.com.br/cidade/marinha-esta-de-olho-nos-rios-e-represas-do-triangulo-17-embarcac-es-foram-apreendidas-1.698117",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-28u9p5"
+ },
+ {
+  "endereco": "prefeitura-e-codau-publicaram-r-52-milhoes-em-compras",
+  "publicada": "2027-01-01",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura e Codau publicaram R$ 52 milhões em compras",
+   "resumo": "Foram 46 licitações e contratações de 12/11 a 1º/1. Limpeza urbana, obras e água somam 79% do valor, boa parte pela Codau. Total e percentual são cálculo do observatório.",
+   "porque": "A companhia de água também varre a rua e refaz o asfalto. Olhar só a Prefeitura esconde metade do gasto.",
+   "doc": "Compras da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=18428839000190",
+   "docs": [],
+   "data": "2027-01-01"
+  },
+  "fatos": [],
+  "previa": "1-uirnu"
  }
 ]
